@@ -1,14 +1,29 @@
-# Exam-Control-Chair-Dashboard
 # 📋 AI Exam Control & Incident Reporting Dashboard
 
-An administrative dashboard designed for school and university exam committees to track student attendance, proctoring logs, and automatically draft formal administrative incident reports using **Python**, **Pandas**, **Gradio**, and **Google Gemini API**.
+A smart administrative tool built with **Python**, **Pandas**, **Gradio**, and **Google Gemini** to streamline exam committee operations, track attendance, and generate official incident reports automatically.
 
-## 🚀 Key Features
-- **Real-Time Attendance & Incident Logging:** Timestamped digital tracking of absences, late arrivals, and exam rule violations displayed in a live `Pandas` dataframe.
-- **Automated Formal Report Generation:** Uses conditional logic to trigger `Gemini API` for critical incidents (e.g., exam violations or medical emergencies), converting brief proctor notes into structured, print-ready formal reports.
-- **User-Friendly Interface:** Built with `Gradio` for rapid deployment and intuitive use by exam supervisors.
+## 🚀 Key Capabilities
 
-## 🛠️ Tech Stack
-- **Language & Data:** `Python 3`, `Pandas`
-- **Generative AI:** `google-genai` (`gemini-2.5-flash`)
-- **Frontend UI:** `Gradio`
+- **Live Attendance & Proctoring Logs:** Records student absences, delays, and rule violations in real time using structured data tables.
+- **Automated Formal Reporting:** Triggers generative AI on critical incidents to transform brief supervisor notes into print-ready official reports.
+- **Intuitive Web Portal:** Offers a clean, fast interface designed for non-technical exam coordinators.
+
+## 🛠 Tech Stack
+
+- **Core:** Python 3, Pandas
+- **AI Engine:** Google Gemini (`google-genai`)
+- **Interface:** Gradio
+
+## ⚙️ Setup & Usage
+
+1. **Clone the repository:**
+
+   git clone https://github.com
+   cd Exam-Control-Chair-Dashboard
+
+ 2. Install dependencies:bash
+pip install pandas gradio google-genai
+
+3. Run the application:
+Open Exam_Control_&_Chair_Dashboard.ipynb in Jupyter Notebook or Google Colab and execute all cells.
+
